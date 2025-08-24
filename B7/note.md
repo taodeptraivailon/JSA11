@@ -1,0 +1,5 @@
+- Repo : kho chua du lieu
+- clone : tao 1 ban sao cua kho ma nguon
+- commit : moi 1 lan thay doi ma nguon, can commit lai de luu lai bai hien tai
+- push : day ma nguon len git
+- pull : lay code commit tu tren git vao may
